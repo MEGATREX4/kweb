@@ -341,3 +341,32 @@ body{
         transform: translateY(10%);
     }
 }
+
+.hoveranim:hover {
+    background-color: #dbeafe89;
+    color: black;   
+}
+
+.hoveranim {
+    background-color: #2b80ffbe;
+    padding: 1rem 1.5rem;
+    text-align: center;
+    color: #ffffff;
+    transition: background 180ms ease-in-out, color 80ms ease-in-out;
+    cursor: pointer;
+
+}
+
+@media (max-width: 900px) {
+    .hoveranim{
+        padding: 2rem 1.5rem;
+    }
+}
+
+.ctabutton:hover{
+    background-color: #3366cd!important;
+    color: #ffffff!important;  
+}
+
+
+

@@ -5,9 +5,20 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.7.2/css/all.min.css">
+    <title>Портфоліо</title>
     <link rel="stylesheet" href="assets/style.css">
     <link rel="stylesheet" href="assets/var.css">
-    <title>Портфоліо</title>
+    <script src="assets/script.js" defer></script>
+
+    <script src="assets/portfolio-data.js" defer></script>
+    <script src="assets/portfolio.js" defer></script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playpen+Sans:wght@100..800&display=swap" rel="stylesheet">
+
 </head>
 
 <body class="w-full min-h-screen">
@@ -37,33 +48,7 @@
 
         <main class="flex-1">
             <div class="waterfall-grid portfolio-grid p-4">
-                <figure class="grid-span-1 portfolio-card border-[#2554bb] border-2 border-dashed rounded">
-                    <img src="https://picsum.photos/seed/portfolio-1/800/600" alt="Зображення портфоліо 1">
-                    <figcaption>
-                        <h3>Назва проєкту</h3>
-                        <p>Короткий опис проєкту</p>
-                    </figcaption>
-                </figure>
-
-                <figure class="grid-span-2x1 portfolio-card border-[#2554bb] border-2 border-dashed rounded">
-                    <img src="https://picsum.photos/seed/portfolio-2/1200/600" alt="Зображення портфоліо 2">
-                    <figcaption>
-                        <h3>Ще один проєкт</h3>
-                        <p>Підзаголовок можна змінити або видалити.</p>
-                    </figcaption>
-                </figure>
-
-                <figure class="grid-span-1 portfolio-card border-[#2554bb] border-2 border-dashed rounded">
-                    <img src="https://picsum.photos/seed/portfolio-3/800/600" alt="Зображення портфоліо 3">
-                </figure>
-
-                <figure class="grid-span-1x2 portfolio-card border-[#2554bb] border-2 border-dashed rounded">
-                    <img src="https://picsum.photos/seed/portfolio-4/800/1200" alt="Зображення портфоліо 4">
-                </figure>
-
-                <figure class="grid-span-1x2 portfolio-card border-[#2554bb] border-2 border-dashed rounded">
-                    <img src="https://picsum.photos/seed/portfolio-5/800/1200" alt="Зображення портфоліо 5">
-                </figure>
+                <div class="waterfall-grid portfolio-grid p-4" data-gallery></div>
             </div>
         </main>
 
